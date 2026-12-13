@@ -1,0 +1,16 @@
+numpy
+pandas
+pyarrow
+scipy>=1.9
+scikit-learn
+catboost
+lightgbm
+xgboost
+optuna
+shap
+statsmodels
+matplotlib
+seaborn
+joblib
+ipython
+jupyterlab
