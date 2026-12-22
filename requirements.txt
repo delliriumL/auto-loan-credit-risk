@@ -14,3 +14,4 @@ seaborn
 joblib
 ipython
 jupyterlab
+lime==0.2.0.1
