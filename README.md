@@ -6,7 +6,7 @@
 
 Поэтому мы построили две модели и отдельно исследовали, как использовать их прогнозы при формировании кредитного портфеля и мониторинге действующих договоров.
 
-[Ноутбук с экспериментами](https://github.com/delliriumL/auto-loan-credit-risk/blob/main/us-auto-loan-credit-risk (4).ipynb) · [Презентация](https://github.com/delliriumL/auto-loan-credit-risk/blob/main/Exeter_ML_Защита_ЦУ.pdf)
+[Ноутбук с экспериментами](https://github.com/delliriumL/auto-loan-credit-risk/blob/main/us-auto-loan-credit-risk%20(4).ipynb) · [Презентация](https://github.com/delliriumL/auto-loan-credit-risk/blob/main/Exeter_ML_Защита_ЦУ.pdf)
 
 ## Данные
 
